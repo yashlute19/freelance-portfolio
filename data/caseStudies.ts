@@ -1,135 +1,77 @@
-export const caseStudies = [
+export const caseStudies: CaseStudyType[] = [
   {
-    main_image_src:
-      "https://res.cloudinary.com/dieth2xb3/image/upload/v1756356325/Screenshot_2025-08-28_at_10.14.32_AM_vndeou.png",
-    project_title: "Reimagining business insurance with a data-driven, AI-powered platform design.",
-    logo_src:
-      "https://cdn.prod.website-files.com/62528d398a42424ab6390ee1/665dcd0c7dc5304519a9a4e0_Standard%20Draft.png",
+    main_image_src: "/projects/insight2.webp",
+    project_title: "Website of Insight Cultural event",
+    logo_src: "",
     description:
-      "We designed, built & deployed on Standard Draft, an AI-powered legal signing platform. It was a multi-year journey.",
+      "The sports points table of insight where all departments compete to get the sports trophy.",
     features: [
-      "R&D-ed & built first-of-it's kind legal contract templating engine to draft & negotiate enterprise-ready NDAs in minutes via wizard-style interface.",
-      "Cut down contract creation time from ~31 days to hours. >10x faster. Several times cheaper.",
+      "INSIGHT, the annual college extravaganza aimed at developing cultural talents of the students. It provides a platform for creative and innovative display of talent. INSIGHT brings together students from all departments to celebrate creativity, talent, and spirit of competition.",
+      "It's a spectacular showcase of cultural performances, sports events, and celebrations that define our college community.",
     ],
     case_study_link: "#",
-    name: "Standard Draft",
+    name: "Insight",
     demo_images: [
-      "https://res.cloudinary.com/dieth2xb3/image/upload/v1756356325/Screenshot_2025-08-28_at_10.14.32_AM_vndeou.png",
-      "https://res.cloudinary.com/dieth2xb3/image/upload/v1756356325/Screenshot_2025-08-28_at_10.14.32_AM_vndeou.png",
-      "https://res.cloudinary.com/dieth2xb3/image/upload/v1756356325/Screenshot_2025-08-28_at_10.14.32_AM_vndeou.png",
+      "/projects/insight1.webp",
+      "/projects/insight2.webp",
+      "/projects/insight3.webp",
+      "/projects/insight4.webp",
     ],
-    test_img:
-      "https://cdn.prod.website-files.com/62528d398a42424ab6390ee1/667adecbe7684da501b70952_image%2014.jpg",
-    testimonial: `"Ionio didn't disappear after the MVP was built. They continued to work with us to fix bugs and make improvements based on user feedback."`,
-    founder_name: "Ryan Samii",
-    position: "Founder & CEO",
   },
   {
-    main_image_src:
-      "https://res.cloudinary.com/dieth2xb3/image/upload/v1756356657/Screenshot_2025-08-28_at_10.20.39_AM_v5cnur.png",
-    project_title: "Enhancing Perlon AI’s user experience for sales success",
-    logo_src:
-      "https://cdn.prod.website-files.com/62528d398a42424ab6390ee1/6659ae5c3907ce45e187ce85_dex-logo.png",
-    description:
-      "Ionio designed, trained, built & deployed an AI-powered personalized slide deck creation & analytics SaaS platform from scratch in ~8 weeks.",
+    main_image_src: "/projects/project2.webp",
+    project_title: "IT Enterprise with best guidance from experts",
+    logo_src: "",
+    description: "Description for the second project goes here.",
     features: [
-      "Create slide decks in minutes rather than hours. Personalized decks convert more. Successful outcomes.",
-      "Dex scrapes Google, LinkedIn & company website for your prospect's info.",
-      "Drastically cut down repetitive labor for SDRs from 20+ hours/month down to just ~2h. 10x faster. 20x cheaper.",
+      "We provide expert-driven IT solutions to help businesses grow with secure, scalable, and modern technology.  ",
+      "Our team ensures reliable development, smooth deployment, and continuous support for every project.",
     ],
     case_study_link: "#",
-    name: "Dex",
-    demo_images: [
-      "https://res.cloudinary.com/dieth2xb3/image/upload/v1756356657/Screenshot_2025-08-28_at_10.20.39_AM_v5cnur.png",
-      "https://res.cloudinary.com/dieth2xb3/image/upload/v1756356657/Screenshot_2025-08-28_at_10.20.39_AM_v5cnur.png",
-      "https://res.cloudinary.com/dieth2xb3/image/upload/v1756356657/Screenshot_2025-08-28_at_10.20.39_AM_v5cnur.png",
-    ],
-    test_img:
-      "https://cdn.prod.website-files.com/62528d398a42424ab6390ee1/667adece3c44f7ae7233676d_video%2011.jpg",
-    testimonial: `"Even though we are from the US and working with a company overseas, they made the experience very personable."`,
-    founder_name: "Reid Chong",
-    position: "Founder & CEO",
+    name: "Project Two",
+    demo_images: ["/projects/project2.webp"],
   },
   {
-    main_image_src:
-      "https://res.cloudinary.com/dieth2xb3/image/upload/v1756356701/Screenshot_2025-08-28_at_10.21.20_AM_qr8ko9.png",
-    project_title: "Refining Scout’s interface and UX for scalable AI automation",
-    logo_src: "https://veerview.ai/assets/images/image05.jpg?v=505d141a",
-    description:
-      "Ionio designed, developed and deployed Veerview AI, a prospecting & data enrichment SaaS for outbound sales —  12 weeks, team of 3.",
+    main_image_src: "/projects/league2.webp",
+    project_title: "TNPS boys hostel league app with leaderboard and team details",
+    logo_src: "",
+    image_fit: "contain",
+    description: "Description for the third project goes here.",
     features: [
-      "Scrape emails from our ~54million brand & employees database based on 50+ datapoints with <5 clicks.",
-      "Enrich data from 10+ sources with proprietary scraper for ecommerce & website data, SEO metrics & social media metrics through a single portal",
+      "The TNPS Boys Hostel League is a legacy competition where seven teams vie for the prestigious title of Champion. Starting this year, we’ve launched a five-year franchise model to strengthen each team’s brand. Along with seven diverse sports, we’ve added an exciting E-sports category to showcase digital talent. A cultural competition also adds a creative dimension, with points from both sports and culture contributing to the final rankings.",
+      "On the grand Hostel Day, teams are honored as the Winner, Runner-up, and Second Runner-up. This year, we've embraced technology by launching our own app to streamline the league's operations and enhance engagement. These activities foster unity, team spirit, and healthy competition among the participants.",
     ],
     case_study_link: "#",
-    name: "Veerview",
-    demo_images: [
-      "https://res.cloudinary.com/dieth2xb3/image/upload/v1756356701/Screenshot_2025-08-28_at_10.21.20_AM_qr8ko9.png",
-      "https://res.cloudinary.com/dieth2xb3/image/upload/v1756356701/Screenshot_2025-08-28_at_10.21.20_AM_qr8ko9.png",
-      "https://res.cloudinary.com/dieth2xb3/image/upload/v1756356701/Screenshot_2025-08-28_at_10.21.20_AM_qr8ko9.png",
+    name: "Project Three",
+    demo_images: ["/projects/league2.webp",
+                  "/projects/league.webp",
     ],
-    test_img:
-      "https://cdn.prod.website-files.com/62528d398a42424ab6390ee1/667adecbea18eeb8f0d91b57_video%204.jpg",
-    testimonial: `"Communication is free-flowing and Veerview can almost always get a hold of someone on Ionio’s team throughout the day."`,
-    founder_name: "TJ Gottfried",
-    position: "Founder",
   },
   {
-    main_image_src:
-      "https://cdn.prod.website-files.com/62528d398a42424ab6390ee1/667a854a4fccb876bd2ac5b7_supplierHQ.png",
-    project_title: "A complete transformation of Acodei’s interface design and user experience",
-    logo_src:
-      "https://cdn.prod.website-files.com/62528d398a42424ab6390ee1/665da4b5d559ba95bc6af154_supplierhq.svg",
-    description:
-      "Ionio designed, developed & launched the SaaS MVP from scratch in 8 weeks in late-2023. Scaled until it crossed several thousand paying users. Then, transferred it over to the in-house tech team.",
+    main_image_src: "/projects/algo1.webp",
+    project_title: "Algorithm Visualizer ",
+    logo_src: "",
+    description: "Understand complex concepts easily with animated execution, pseudocode explanations, and guided practice.",
     features: [
-      "Built a robust production-grade system to support large influx of users during launch — implemented intelligent-caching for sub-2second load times on search & database lookups.",
-      "24/7 availability & responsive support during critical launch & beta period",
+      "Learn algorithms in an interactive and visual way with our 3D Algorithm Visualizer platform. Explore detailed theory, animated execution, and step-by-step explanations designed for better understanding.",
+      "Practice with real GATE questions, track your progress, and improve problem-solving skills with AI assistance. Everything you need to master Data Structures and Algorithms in one powerful learning environment.",
     ],
     case_study_link: "#",
-    name: "SuppierHQ",
+    name: "Project Four",
     demo_images: [
-      "https://pbs.twimg.com/media/GpPxvDUWEAAILZW?format=jpg&name=4096x4096",
-      "https://pbs.twimg.com/media/GpPxvDUWEAAILZW?format=jpg&name=4096x4096",
-      "https://pbs.twimg.com/media/GpPxvDUWEAAILZW?format=jpg&name=4096x4096",
+      "/projects/algo1.webp",
+      "/projects/algo2.webp",
+      "/projects/algo3.webp",
+      "/projects/algo4.webp",
     ],
-    test_img:
-      "https://cdn.prod.website-files.com/62528d398a42424ab6390ee1/667adecda06c8f453168901f_video%2012.jpg",
-    testimonial: `"Ionio was very professional and provided excellent support throughout the entire process."`,
-    founder_name: "Brad Milne",
-    position: "Co-Founder",
-  },
-  {
-    main_image_src:
-      "https://cdn.prod.website-files.com/62528d398a42424ab6390ee1/6672c97bbd3718b215565426_Wordout.png",
-    project_title: "Bridging the gap between cutting-edge technology and user accessibility",
-    logo_src:
-      "https://cdn.prod.website-files.com/62528d398a42424ab6390ee1/667404a553e0149bc2d16e69_wordout.png",
-    description:
-      "We designed, developed, deployed & scaled WordOut an AI-powered social media content creation, repurposement & scheduling platform. MVP in 6 weeks. First of it’s kind in 2022. ✨",
-    features: [
-      "~20x faster than with manual effort. Convert videos, ebooks, docs into 100s of social media content pieces with a single click.",
-      "Automated 90% of the content creation task. Saved $7-15k/month in manual labour",
-    ],
-    case_study_link: "#",
-    name: "Wordout",
-    demo_images: [
-      "https://pbs.twimg.com/media/GpPxvDUWEAAILZW?format=jpg&name=4096x4096",
-      "https://pbs.twimg.com/media/GpPxvDUWEAAILZW?format=jpg&name=4096x4096",
-      "https://pbs.twimg.com/media/GpPxvDUWEAAILZW?format=jpg&name=4096x4096",
-    ],
-    test_img:
-      "https://cdn.prod.website-files.com/62528d398a42424ab6390ee1/667adece0c823fe11cb6aa89_video%2010.jpg",
-    testimonial: `"Ionio's team was understanding about this and did not get discouraged when new bugs were found."`,
-    founder_name: "Michael Guimarin",
-    position: "Founder",
   },
 ];
 
 export interface CaseStudyType {
   main_image_src: string;
   project_title: string;
-  logo_src: string;
+  logo_src?: string;
+  image_fit?: "cover" | "contain";
   description: string;
   features: string[];
   case_study_link: string;

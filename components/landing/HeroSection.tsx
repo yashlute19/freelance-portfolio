@@ -95,8 +95,11 @@ function HomePage() {
             type="button"
             className="cursor-pointer"
             variant={"outline"}
+            onClick={() => {
+              document.getElementById('case-studies-heading')?.scrollIntoView({ behavior: 'smooth' });
+            }}
           >
-            View Case Studios
+            View Projects
           </Button>
         </div>
 
@@ -114,13 +117,15 @@ function HomePage() {
                 className="group mx-1 flex-shrink-0 cursor-pointer md:mx-4"
               >
                 <div className="relative flex h-16 items-center justify-center p-4 transition-all duration-300 ease-in-out">
-                  <img
-                    src={caseStudy.logo_src}
-                    alt={`${caseStudy.project_title} logo`}
-                    className={`max-h-full max-w-full object-contain opacity-80 grayscale filter transition-all duration-300 ease-in-out hover:opacity-100 hover:brightness-110 hover:grayscale-0`}
-                    loading="lazy"
-                    decoding="async"
-                  />
+                  {caseStudy.logo_src && (
+                    <img
+                      src={caseStudy.logo_src}
+                      alt={`${caseStudy.project_title} logo`}
+                      className={`max-h-full max-w-full object-contain opacity-80 grayscale filter transition-all duration-300 ease-in-out hover:opacity-100 hover:brightness-110 hover:grayscale-0`}
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  )}
                 </div>
               </div>
             ))}
@@ -159,11 +164,11 @@ function HomePage() {
                 aria-label={`${index + 1} of ${caseStudies.length}: ${caseStudy.name}`}
               >
                 <div key={`case-study-${index}`} className="w-full max-w-sm space-y-3 text-left">
-                  <div className="bg-tag-bg flex aspect-square items-center justify-center rounded-md p-4">
+                  <div className="bg-tag-bg relative aspect-video overflow-hidden rounded-md">
                     <img
                       src={caseStudy["main_image_src"]}
-                      className="max-h-full max-w-full object-contain"
-                      alt={`${caseStudy.name} project preview - ${caseStudy.project_title}`}
+                      className={`h-full w-full ${caseStudy.image_fit === "contain" ? "object-contain bg-slate-900/5 dark:bg-slate-100/5 p-2" : "object-cover"}`}
+                      alt={`project preview - ${caseStudy.project_title}`}
                       loading={index < 4 ? "eager" : "lazy"}
                       decoding={index < 4 ? "sync" : "async"}
                     />
@@ -172,10 +177,6 @@ function HomePage() {
                     <p className="text-heading text-md leading-snug">
                       {caseStudy["project_title"]}
                     </p>
-                    <div className="flex items-center gap-3">
-                      <p className="text-heading text-sm font-medium">Standard Draft</p>
-                      <p className="text-heading text-sm">[AI DOCUMENT]</p>
-                    </div>
                   </div>
                 </div>
               </CarouselItem>

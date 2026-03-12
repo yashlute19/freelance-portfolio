@@ -6,9 +6,10 @@ interface ImageCarouselProps {
   images: string[];
   caseStudyId: number;
   caseStudyName: string;
+  imageFit?: "cover" | "contain";
 }
 
-const ImageCarousel: React.FC<ImageCarouselProps> = ({ images, caseStudyName }) => {
+const ImageCarousel: React.FC<ImageCarouselProps> = ({ images, caseStudyName, imageFit }) => {
   return (
     <div
       className="relative rounded-lg focus-within:ring-2 focus-within:ring-blue-500 focus-within:ring-offset-2"
@@ -40,7 +41,7 @@ const ImageCarousel: React.FC<ImageCarouselProps> = ({ images, caseStudyName }) 
                 <img
                   src={image}
                   alt={`${caseStudyName} project screenshot ${index + 1}: Showcasing the user interface and design`}
-                  className="h-full w-full rounded-lg object-cover"
+                  className={`h-full w-full rounded-lg ${imageFit === "contain" ? "object-contain bg-slate-900/5 dark:bg-slate-100/5 p-4" : "object-cover"}`}
                   loading={index === 0 ? "eager" : "lazy"}
                   decoding={index === 0 ? "sync" : "async"}
                   width="800"

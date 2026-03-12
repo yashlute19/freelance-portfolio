@@ -49,19 +49,19 @@ const CaseStudyCard: React.FC<CaseStudyCardProps> = ({ caseStudy, index }) => {
     >
       <div ref={contentRef} className="col-span-1 space-y-6 lg:col-span-5">
         <div className="space-y-6">
-          <div className="flex items-center">
-            <img
-              src={caseStudy.logo_src}
-              className="aspect-auto max-h-8 w-auto"
-              alt={`${caseStudy.name} company logo`}
-              loading="lazy"
-              decoding="async"
-            />
-          </div>
+          {caseStudy.logo_src && (
+            <div className="flex items-center">
+              <img
+                src={caseStudy.logo_src}
+                className="aspect-auto max-h-8 w-auto"
+                alt={`${caseStudy.name} company logo`}
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+          )}
 
           <div className="space-y-3">
-            <p className="text-tag text-sm font-normal">{caseStudy.name}</p>
-
             <h3
               id={`case-study-${index}-title`}
               className="text-h4 text-heading pr-4 text-2xl leading-tight font-semibold lg:text-3xl"
@@ -85,25 +85,11 @@ const CaseStudyCard: React.FC<CaseStudyCardProps> = ({ caseStudy, index }) => {
             </ul>
           </div>
         </div>
-
-        <Button
-          variant="outline"
-          className="w-full transition-all duration-200 hover:shadow-md focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 sm:w-auto"
-          aria-describedby={`case-study-${index}-description`}
-          type="button"
-        >
-          View case study
-          <span className="sr-only"> for {caseStudy.name}</span>
-        </Button>
-
-        <p id={`case-study-${index}-description`} className="sr-only">
-          Learn more about the {caseStudy.name} project and its implementation details
-        </p>
       </div>
 
       <div
         ref={imageRef}
-        className="col-span-1 aspect-[4/3] lg:col-span-7"
+        className="col-span-1 aspect-video lg:col-span-7"
         role="region"
         aria-label={`${caseStudy.name} project screenshots`}
       >
@@ -111,6 +97,7 @@ const CaseStudyCard: React.FC<CaseStudyCardProps> = ({ caseStudy, index }) => {
           images={caseStudy.demo_images}
           caseStudyId={index}
           caseStudyName={caseStudy.name}
+          imageFit={caseStudy.image_fit}
         />
       </div>
     </section>
@@ -156,7 +143,7 @@ const CaseStudies: React.FC = () => {
     <>
       <section
         ref={sectionRef}
-        className="mx-auto max-w-7xl px-5 py-16 md:py-24"
+        className="mx-auto max-w-7xl px-5 pt-16 pb-24 md:pt-24 md:pb-32"
         aria-labelledby="case-studies-heading"
         role="region"
       >
@@ -164,7 +151,7 @@ const CaseStudies: React.FC = () => {
         <SectionHeading
           ref={headingRef}
           badge="Designs That Drive Growth"
-          heading="Recent case studies"
+          heading="Recent projects"
           description="Explore our latest projects featuring AI-powered platforms, business solutions, and innovative designs that have driven measurable growth for our clients."
           size="md"
           align="center"
@@ -175,7 +162,7 @@ const CaseStudies: React.FC = () => {
 
         {/* Case Studies */}
         <div className="space-y-8 md:space-y-24" role="main" aria-label="Case studies collection">
-          {caseStudies.slice(0, 3).map((caseStudy, index) => (
+          {caseStudies.slice(0, 4).map((caseStudy, index) => (
             <div key={`${caseStudy.name}-${index}`}>
               <CaseStudyCard caseStudy={caseStudy} index={index} />
             </div>

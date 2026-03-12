@@ -82,7 +82,7 @@ const ProcessCards: React.FC = () => {
 
     const headerPin = ScrollTrigger.create({
       trigger: sectionRef.current,
-      start: "top 5%",
+      start: "top 20%",
       endTrigger: slidesRef.current[slidesRef.current.length - 2],
       end: "center top",
       pin: headingRef.current,
@@ -96,7 +96,7 @@ const ProcessCards: React.FC = () => {
       const tl = gsap.timeline({
         scrollTrigger: {
           trigger: slide,
-          start: "top 25%",
+          start: "top 35%",
           end: "bottom top",
           scrub: 1,
           pin: true,
@@ -186,7 +186,7 @@ const ProcessCards: React.FC = () => {
   };
 
   return (
-    <div ref={sectionRef} className="relative space-y-4 px-4 sm:px-6 lg:px-8">
+    <div ref={sectionRef} className="relative mt-16 md:mt-24 space-y-4 px-4 sm:px-6 lg:px-8">
       <SectionHeading
         ref={headingRef}
         badge="Our Proven Process"
